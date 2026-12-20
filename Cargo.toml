@@ -1,0 +1,21 @@
+[workspace]
+resolver = "2"
+members = [
+    "apps/logforge-cli",
+    "crates/logforge-core",
+    "crates/logforge-parser",
+    "crates/logforge-search",
+    "crates/logforge-export",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/vasanthmeta/DevForge"
+rust-version = "1.75"
+
+[workspace.dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+thiserror = "2"
