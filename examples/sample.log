@@ -1,0 +1,6 @@
+2026-12-20 09:00:01 INFO Application started
+2026-12-20 09:00:03 WARN Cache response is slow
+2026-12-20 09:00:04 ERROR Database connection refused
+2026-12-20 09:00:05 INFO Retrying database connection
+2026-12-20 09:00:06 DEBUG Retry attempt 1
+2026-12-20 09:00:08 ERROR Request failed after retry
