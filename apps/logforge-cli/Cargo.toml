@@ -1,0 +1,14 @@
+[package]
+name = "logforge-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "logforge"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+clap.workspace = true
+logforge-core = { path = "../../crates/logforge-core" }
